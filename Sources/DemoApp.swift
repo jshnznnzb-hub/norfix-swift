@@ -4,7 +4,7 @@
 import SwiftUI
 
 // --- fill these in from your NORFIX dashboard (Apps -> your app) -------------
-private let baseURL = "http://127.0.0.1:8090"
+private let baseURL = "https://ahanov.net"
 private let appName = "DemoApp"
 private let ownerId = "YOUR_OWNER_ID"
 private let secret = "YOUR_APP_SECRET"
