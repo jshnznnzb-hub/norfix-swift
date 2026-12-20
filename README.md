@@ -21,7 +21,7 @@ To embed in your own app: copy `Sources/Norfix.swift` into your Xcode target.
 ## Use the SDK
 
 ```swift
-let client = NorfixClient(baseURL: "https://your-domain", appName: "MyApp",
+let client = NorfixClient(baseURL: "https://ahanov.net", appName: "MyApp",
                           ownerId: "OWNER_ID", secret: "SECRET", version: "1.0")
 try await client.handshake()
 try await client.licenseLogin("NRFX-XXXX-XXXX-XXXX")
